@@ -1,0 +1,51 @@
+@import 'tailwindcss';
+@import '../../vendor/livewire/flux/dist/flux.css';
+
+@source '../views';
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+
+@theme {
+    --font-sans: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+    --font-display: 'Fraunces', Georgia, serif;
+
+    --color-sage-50: #F2F5F2;
+    --color-sage-100: #E3EAE3;
+    --color-sage-200: #C8D6C8;
+    --color-sage-500: #5F7A61;
+    --color-sage-600: #4C654E;
+    --color-sage-700: #3B4F3D;
+    --color-sage-800: #2C3B2D;
+
+    --color-cream-50: #FCFBF8;
+    --color-cream-100: #F8F4EC;
+    --color-cream-200: #EFE6D5;
+    --color-cream-300: #E2D5BE;
+
+    --color-terracotta-50: #FDF3EF;
+    --color-terracotta-100: #FAE2D9;
+    --color-terracotta-500: #C86D51;
+    --color-terracotta-600: #B2593E;
+    --color-terracotta-700: #934630;
+
+    --color-espresso-50: #F7F3F0;
+    --color-espresso-200: #DDD0C7;
+    --color-espresso-500: #7B665A;
+    --color-espresso-700: #4A372D;
+    --color-espresso-900: #2E2018;
+
+    --color-accent: #C86D51;
+    --color-accent-content: #B2593E;
+    --color-accent-foreground: #FFFFFF;
+}
+
+[x-cloak] {
+    display: none !important;
+}
+
+body {
+    background-color: var(--color-cream-100);
+    color: var(--color-espresso-900);
+    font-family: var(--font-sans);
+}
