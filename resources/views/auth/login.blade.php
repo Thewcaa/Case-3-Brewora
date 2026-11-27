@@ -46,12 +46,11 @@
                 @enderror
             </div>
 
-            <div class="flex items-center justify-between">
+            <div class="flex items-center">
                 <label class="inline-flex items-center gap-2 text-xs text-espresso-700">
                     <input type="checkbox" name="remember" class="rounded border-cream-300 text-terracotta-500 focus:ring-terracotta-500" />
                     <span>Ingat sesi saya</span>
                 </label>
-                <span class="text-xs text-espresso-500">Demo: admin@brewora.test / password</span>
             </div>
 
             <button
